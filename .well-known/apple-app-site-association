@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "DS49HMCKZC.care.adder.app"
+        ],
+        "components": [
+          {
+            "/": "/pick/*",
+            "comment": "A place shared from adder opens in the app"
+          }
+        ]
+      }
+    ]
+  }
+}

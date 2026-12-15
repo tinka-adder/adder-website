@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>adder · a place from a friend</title>
+<meta name="description" content="A small private app where friends share the care they trust.">
+<meta property="og:title" content="adder · a place from a friend">
+<meta property="og:description" content="A small private app where friends share the care they trust.">
+<meta property="og:image" content="https://adder.care/assets/og-adder.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/FluxischElse-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face {
+    font-family: "Fluxisch Else";
+    src: url("/fonts/FluxischElse-Regular.woff2") format("woff2"), url("/fonts/FluxischElse-Regular.woff") format("woff");
+    font-weight: 400; font-style: normal; font-display: swap;
+  }
+  :root { --pink: #FF96C7; --grey: #e9e9eb; --soft: #787878; --line: #000; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    color: #000; font-family: "Fluxisch Else", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%;
+    min-height: 100svh; display: flex; flex-direction: column; align-items: center;
+    padding: 40px 28px 28px; text-align: center;
+  }
+  main { width: 100%; max-width: 380px; flex: 1; display: flex; flex-direction: column; }
+  .logo { width: 120px; height: auto; display: block; margin: 0 auto; }
+  h1 { font-weight: 400; font-size: 34px; line-height: 1; margin-top: 16px; }
+  .lead { font-size: 17px; line-height: 24px; margin: 22px 0 28px; }
+  .lead + .test { margin-top: -10px; }
+  .test { font-size: 14px; line-height: 20px; color: var(--soft); margin: 0 auto 28px; max-width: 320px; }
+  .center .test + .lead { margin-top: 0; }
+  .steps { border-top: 1px solid var(--line); }
+  .step { display: flex; gap: 18px; text-align: left; padding: 18px 0 20px; border-bottom: 1px solid var(--line); }
+  .n { flex: none; width: 28px; height: 28px; margin-top: 4px; border-radius: 50%; border: 1px solid #000; font-size: 15px; line-height: 27px; text-align: center; }
+  .body { min-width: 0; }
+  .t { font-size: 15px; line-height: 21px; margin-top: 12px; }
+  .btn { display: inline-block; background: var(--pink); border-radius: 40px; padding: 0 18px; height: 36px; line-height: 35px; font-size: 18px; color: #000; text-decoration: none; }
+  .btn:active, .chip:active { opacity: .7; }
+  .label { font-size: 13px; margin-top: 16px; }
+  .chip { display: inline-block; margin-top: 8px; background: var(--grey); border: 0; border-radius: 40px; padding: 0 18px; height: 36px; line-height: 35px; font: inherit; font-size: 18px; color: #000; cursor: pointer; }
+  .chip:focus-visible, .btn:focus-visible { outline: 2px solid #000; outline-offset: 2px; }
+  .center { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+  .center .lead { margin-bottom: 28px; }
+  footer { margin-top: 32px; font-size: 13px; color: var(--soft); display: flex; gap: 24px; justify-content: center; }
+  footer a { color: #000; text-underline-offset: 4px; }
+  [hidden] { display: none !important; }
+</style>
+<style>
+  .btn { display:block; height:48px; line-height:48px; border-radius:40px; background:var(--pink); color:#000; text-decoration:none; font-size:17px; margin-top:8px; }
+  .small { font-size:14px; line-height:20px; color:var(--soft); margin-top:22px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="/assets/logo.svg" alt="adder">
+  <h1>A place from a friend</h1>
+  <p class="lead">This place was passed on through adder, a small private app where friends share the care they trust.</p>
+  <p class="lead" style="margin-top:0">adder is invite-only. Curious? Ask the friend who sent you this place: they can invite you from the app.</p>
+  <p class="small">Already in adder? Then this link opens the place in the app.</p>
+</main>
+</body>
+</html>
