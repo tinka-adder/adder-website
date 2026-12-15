@@ -67,16 +67,16 @@
   <table>
     <thead><tr><th>What</th><th>Why</th><th>On what basis</th></tr></thead>
     <tbody>
-      <tr><td>Your name and email address</td><td>So your friends know it’s you, and so we can send your login code</td><td>To run adder for you</td></tr>
+      <tr><td>Your name and email address</td><td>So your friends know it’s you, and so we can send your login code</td><td>Needed for adder to work (our agreement with you)</td></tr>
       <tr><td>Your ticks when you came in (18 or older, terms and privacy, health consent, being found by friends of friends), with the date</td><td>So we can show you agreed, and when</td><td>Our legal duty to show consent</td></tr>
       <tr><td>The places you trust, with your words: why, good to know, who it’s good for</td><td>That is what adder is for: passing them on to your nest</td><td>Your explicit consent (health data)</td></tr>
       <tr><td>Whether you trust a place anonymously</td><td>So your friends see your words but not your name</td><td>Your explicit consent</td></tr>
-      <tr><td>Who your friends are, who invited whom, requests to connect</td><td>Your nest decides what you see</td><td>To run adder for you</td></tr>
+      <tr><td>Who your friends are, who invited whom, requests to connect</td><td>Your nest decides what you see</td><td>Needed for adder to work (our agreement with you)</td></tr>
       <tr><td>Your saved places and private notes</td><td>So you find them back. Only you see them</td><td>Your explicit consent</td></tr>
       <tr><td>Your questions in Ask your nest, and the answers you give</td><td>So friends can help you find someone</td><td>Your explicit consent</td></tr>
       <tr><td>What you send through “Something’s off?”</td><td>So we can look into it</td><td>Our legitimate interest in keeping adder right</td></tr>
       <tr><td>The first name and email of friends you invite</td><td>To send their invitation, and to show you who isn’t in yet</td><td>Our legitimate interest, and theirs, in being invited by you</td></tr>
-      <tr><td>Details you add or correct on a place (address, phone, website)</td><td>So everyone sees the right details, with who last updated them</td><td>To run adder for you</td></tr>
+      <tr><td>Details you add or correct on a place (address, phone, website)</td><td>So everyone sees the right details, with who last updated them</td><td>Needed for adder to work (our agreement with you)</td></tr>
       <tr><td>Your choices for notifications, and a code from your phone to send them</td><td>So we only notify you the way you want</td><td>Your choice in the app</td></tr>
       <tr><td>A short log of attempts (login codes, searching a friend by email, friend codes) and of notifications sent</td><td>To stop misuse, and to send no more than we promised</td><td>Our legitimate interest in keeping adder safe</td></tr>
     </tbody>
@@ -85,9 +85,8 @@
 
   <h2>What we don’t keep</h2>
   <ul>
-    <li>Your home address.</li>
     <li>Where you are. Your location stays on your phone, to show places near you. To pick your country code when you add a place, your phone asks Apple which country you’re in. Neither reaches us.</li>
-    <li>Your contacts. adder never reads your address book.</li>
+    <li>Your contacts. adder doesn’t read your address book.</li>
     <li>Passwords. You come in with a code that works once.</li>
     <li>Advertising or tracking tools. There are none in adder.</li>
   </ul>
@@ -109,7 +108,7 @@
       <tr><td>Only the two of us</td><td>What you send through “Something’s off?”.</td></tr>
     </tbody>
   </table>
-  <p>The two of us can see the database, because we keep adder running. We look only when something needs fixing, for our weekly check (see Claude below), or when you ask us to.</p>
+  <p>The two of us can see the database, because we keep adder running. We look only when something needs fixing, for a regular check for mistakes and duplicates, or when you ask us to.</p>
 
   <h2>Where it lives</h2>
   <p>Everything you add to adder is stored in Ireland. A few services help us run it:</p>
@@ -118,12 +117,12 @@
     <tbody>
       <tr><td>Supabase</td><td>Our database and login. Receives everything listed above. Servers in Ireland (company in Singapore and the United States).</td></tr>
       <tr><td>Lettermint</td><td>Sends your login code, invitations and the notification emails you switch on. Receives the name and email address of the person receiving the mail, and the text of the mail. Dutch company, servers in the EU.</td></tr>
-      <tr><td>Apple</td><td>The App Store, TestFlight, notifications on your phone (we send them to Apple directly: a code of your phone and the text of the notification), the map in the app, and your country (see above). Receives what Apple’s own privacy policy describes. United States and Ireland.</td></tr>
+      <tr><td>Apple</td><td>The App Store, notifications on your phone (we send them to Apple directly: a code of your phone and the text of the notification), the map in the app, and your country (see above). Receives what Apple’s own privacy policy describes. United States and Ireland.</td></tr>
       <tr><td>Expo</td><td>Delivers app updates to your phone. Until everyone has the latest version of adder, it still passes some notifications on to Apple: then it receives a code of your phone and the text of the notification, never what you search for. United States.</td></tr>
       <tr><td>Google</td><td><em>Look it up</em>: finds the details of a practice. Receives only what you type, sent from our server, never who you are. When you paste a Google Maps link, your phone opens it to read the place. United States.</td></tr>
       <tr><td>Photon (OpenStreetMap)</td><td>Looks up a street when you add a place. Receives only the address you type. Germany.</td></tr>
       <tr><td>statichost.eu</td><td>Hosts this website, adder.care. Receives what any website receives from a visitor. Swedish company, servers in Sweden.</td></tr>
-      <tr><td>Claude (Anthropic)</td><td>Helps the two of us run adder: a weekly check of new members, places and words for mistakes and duplicates, and help with writing the app. Sees what is in the database, including names and words. We use it on a business plan (Claude Team), under terms where Anthropic does not train its models on our data. United States.</td></tr>
+      <tr><td>Claude (Anthropic)</td><td>Helps us run adder. We use it on a business plan (Claude Team), under terms where Anthropic does not train its models on our data. United States.</td></tr>
     </tbody>
   </table>
   <p>Where a service is outside Europe, it is bound by the EU’s standard rules for data that leaves Europe (standard contractual clauses, or the EU–US Data Privacy Framework). We would rather run adder fully in Europe, and we are working on it.</p>
